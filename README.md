@@ -7,9 +7,9 @@ A small Aseprite extension that shows your layer sheet as a rotating sprite stac
 1. Pack the extension (or download the `.aseprite-extension` file).
    Run this in the project folder:
 
-   ```bash
+```bash
 npm run build
-   ```
+```
 
 2. In Aseprite open **Edit > Preferences > Extensions**.
 3. Click **Add Extension** and select `spritestack-preview.aseprite-extension`.
