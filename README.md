@@ -1,12 +1,14 @@
 # SpriteStack Preview for Aseprite
 A small Aseprite extension that shows your layer sheet as a rotating sprite stack.
 
+![preview](./repo/preview.gif)
+
 ## Installation
 1. Pack the extension (or download the `.aseprite-extension` file).
    Run this in the project folder:
 
    ```bash
-		npm run build
+npm run build
    ```
 
 2. In Aseprite open **Edit > Preferences > Extensions**.
