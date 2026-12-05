@@ -2,7 +2,7 @@
 A small Aseprite extension that shows your layer sheet as a rotating sprite stack.
 
 ## Installation
-1. Pack the extension (or use the `spritestack-preview.aseprite-extension` file if you already have it).
+1. Pack the extension (or download the `.aseprite-extension` file).
    Run this in the project folder:
 
    ```bash

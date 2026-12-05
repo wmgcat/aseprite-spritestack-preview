@@ -1,7 +1,7 @@
 {
   "name": "spritestack-preview",
   "displayName": "SpriteStack Preview",
-  "description": "Rotating sprite stack preview for horizontal layer sheets.",
+  "description": "Rotating sprite stack preview for horizontal layer sheets",
   "version": "26.05.12",
 	"scripts": {
 		"build": "zip spritestack-preview.aseprite-extension package.json spritestack.lua render.lua grid.lua"
